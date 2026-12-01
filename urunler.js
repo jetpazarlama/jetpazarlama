@@ -10,6 +10,19 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScgFiYkJ8WVnwbvMuaxdxzREhgF_Ds2kPGx4VxsJ2IhA&s=10",
         "aciklama": "215125",
+        "sira": 2
+    },
+    "2": {
+        "baslik": "BRİCKS",
+        "kategori": "YAPI OYUNCAKLARI",
+        "marka": "Birlik Oyuncak",
+        "stokKodu": "BLK-999",
+        "barkodKodu": "691112512586",
+        "eskiFiyat": "+2",
+        "fiyat": "1400",
+        "indirim": "",
+        "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsENvadyOOHxmM3Cy9oSbgLPuo9q0tpoWT4YTYQYBNkw&s",
+        "aciklama": "BRİCKS BLOK 20'Lİ STANDLI ",
         "sira": 1
     }
 };
