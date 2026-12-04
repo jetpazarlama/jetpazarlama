@@ -10,7 +10,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScgFiYkJ8WVnwbvMuaxdxzREhgF_Ds2kPGx4VxsJ2IhA&s=10",
         "aciklama": "215125",
-        "sira": 2
+        "sira": 1
     },
     "2": {
         "baslik": "BRİCKS",
@@ -23,7 +23,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsENvadyOOHxmM3Cy9oSbgLPuo9q0tpoWT4YTYQYBNkw&s",
         "aciklama": "BRİCKS BLOK 20'Lİ STANDLI ",
-        "sira": 3
+        "sira": 2
     },
     "3": {
         "baslik": "NEE DOH BUZ KÜPÜ ",
@@ -36,7 +36,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://hizliresim.com/8gtkgci6",
         "aciklama": "Schylling NeeDoh Nice Cube Pembe Antistres Küp Oyuncak 3+ Yaş İçin Eşsiz Dokulu Hediyelik\nSchylling Needoh Nice Cube Super Solid Squish - Pembe — eğlenceli ve rahatlatıcı bir deneyim sunan bu küp, stres atmanın en keyifli yolunu sunuyor!\n\n✨ Özellikler:\n-       Kutu içeriği 12 adettir.\n- ✅ Eşsiz Dokusu — sıkıldığında yavaşça eski formuna dönen yumuşak ve tatmin edici yapı.\n- 🎨 Şeffaf ve Canlı Renkler — içindeki özel dolguyu gösteren göz alıcı tasarım.\n- 🧩 Her Yaşa Uygun Antistres — hem çocuklar hem de yetişkinler için harika bir sakinleştirici.\n\nBu küp, ofiste odaklanmaya çalışan yetişkinlerden, duyusal oyunları seven 3 yaş ve üzeri çocuklara kadar herkes için idealdir. Rahatlatıcı dokusu ve eğlenceli tasarımıyla, stresli anlarınızı keyifli hale getirecek!\n\nSchylling NeeDoh Nice Cube Super Solid Squish - Pink\n\nElinizden düşüremeyeceğiniz, ezber bozan bir dokunma deneyimine hazır olun!\n\nDünyada viral olan NeeDoh Nice Cube, klasik stres toplarını ve oyuncaklarını tamamen unutturacak yepyeni bir formla karşınızda. İlk bakışta sert bir buz küpünü andıran bu havalı tasarım, sıkıştırdığınız an yerini aşırı tatmin edici ve tok bir esneme hissine bırakıyor. Sıktıktan sonra yavaşça eski formuna dönen bu benzersiz küpü elinizden düşüremeyeceksiniz!\n\nŞık tasarımı, canlı renkleri ve iç rahatlatan dokusuyla hem çocuklar hem de yetişkinler için mükemmel bir odaklanma ve rahatlama aracı!\n\n\nÖne Çıkan Özellikler:\n\nEşsiz Dokusu: Küp formundaki bu ürün, diğer esnek oyuncaklardan farklı olarak, sıkıldığında yavaşça eski formuna dönen oldukça yumuşak, tok ve tatmin edici bir yapıya sahiptir.\nŞeffaf ve Canlı Renkler: İçindeki özel dolguyu ve üzerindeki ikonik kabartmalı NeeDoh logosunu gösteren göz alıcı renk tasarımları.\nHer Yaşa Uygun Antistres: Ofiste odaklanmaya çalışan yetişkinlerden, duyusal oyunları seven çocuklara (3 yaş ve üzeri) kadar herkes için harika bir sakinleştirici.\n\nÖnemli Bilgilendirme: Ürün görselleri ve ambalajı, üretici firma güncellemelerine bağlı olarak farklılık gösterebilir.",
-        "sira": 1
+        "sira": 3
     }
 };
 
