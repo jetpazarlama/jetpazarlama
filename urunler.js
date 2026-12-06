@@ -1,17 +1,4 @@
 const urunlerVeritabani = {
-    "1": {
-        "baslik": "ur1",
-        "kategori": "",
-        "marka": "Birlik Oyuncak",
-        "stokKodu": "BLK-999",
-        "barkodKodu": "868000000999",
-        "eskiFiyat": "",
-        "fiyat": "155",
-        "indirim": "",
-        "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScgFiYkJ8WVnwbvMuaxdxzREhgF_Ds2kPGx4VxsJ2IhA&s=10",
-        "aciklama": "215125",
-        "sira": 5
-    },
     "2": {
         "baslik": "BRİCKS",
         "kategori": "YAPI OYUNCAKLARI",
@@ -23,7 +10,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsENvadyOOHxmM3Cy9oSbgLPuo9q0tpoWT4YTYQYBNkw&s",
         "aciklama": "BRİCKS BLOK 20'Lİ STANDLI ",
-        "sira": 6
+        "sira": 5
     },
     "3": {
         "baslik": "NEE DOH BUZ KÜPÜ ",
@@ -66,7 +53,7 @@ const urunlerVeritabani = {
     },
     "6": {
         "baslik": "BRİCKS BLOKLAR",
-        "kategori": "STRES OYUNCAKLARI",
+        "kategori": "YAPI OYUNCAKLARI",
         "marka": "Birlik Oyuncak",
         "stokKodu": "BLK-999",
         "barkodKodu": "6911125125866",
