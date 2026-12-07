@@ -128,7 +128,8 @@ const bosKategorilerDB = {
     "OYUNLAR": "https://storage.oyungezer.com.tr/ogz-public/public/content/2023/03/18/content_6415a110d75c6_77855.jpg",
     "YAPI OYUNCAKLARI": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6T_QKigJ0qVU3WHXT9deepWfz2Sx-WnvEP14z3rY_A&s=10",
     "STRES OYUNCAKLARI": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIoo-Wj1yPBdQ6i1yE05xcfSCoL_0zRqyMKL6TcAEdw&s=10",
-    "AKSESUAR ÜRÜNLER": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzEVYg8Ky_e_v1LNTsX7s_NXkHuGipP70_UE-s3-QEdw&s=10"
+    "AKSESUAR ÜRÜNLER": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzEVYg8Ky_e_v1LNTsX7s_NXkHuGipP70_UE-s3-QEdw&s=10",
+    "HOBİ ÜRÜNLERİ": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-SSZ2bGoSnCE4x1xAuxpwc1CU2zQUe8zD9Y433A121A&s=10"
 };
 
 const kategoriSirasiDB = [
@@ -141,5 +142,6 @@ const kategoriSirasiDB = [
     "UZAKTAN KUMANDALI ARAÇLAR",
     "KOLEKSİYON BEBEKLERİ",
     "OYUNLAR",
-    "AKSESUAR ÜRÜNLER"
+    "AKSESUAR ÜRÜNLER",
+    "HOBİ ÜRÜNLERİ"
 ];
