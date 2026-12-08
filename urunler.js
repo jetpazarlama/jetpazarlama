@@ -10,7 +10,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47bFhXPg89yLTBUjG9WUqbRTtwNObIZmBJY8p4Qdh7Q&s=10",
         "aciklama": "Bricks modeller kutuda 20 adet bulunmaktadır. Arvela 40 Adet Bricks Marka Tüm Modeller Tümü Kutulu - Koleksiyon 40 Adet Bricks Marka Tüm Modeller Tümü Kutulu - Koleksiyon 40’lı Bricks Lego Figür Seti, toplu alım ve koleksiyon için avantajlı bir seçenektir. Mini bricks parçalardan oluşan figürler kolay monte edilir ve eğlenceli bir kurulum deneyimi sunar. Dayanıklı ve kaliteli plastik malzemeden üretilmiştir. El becerilerini, dikkat gelişimini ve yaratıcılığı destekler. Oyun amaçlı kullanımın yanı sıra masa üstü ve raflarda dekoratif olarak da kullanılabilir. Toplu satış, hediyelik ve koleksiyon amaçlı tercih edilebilir. Mini bricks parçalardan oluşur. Kolay monte edilebilir yapıdadır. Dayanıklı ve kaliteli plastik malzeme kullanılmıştır. El becerilerini ve dikkat gelişimini destekler. Oyun ve dekoratif kullanım için uygundur. Koleksiyon ve toplu alım için idealdir. Ürünler koruyucu kutulu gönderim yapılmaktadır.",
-        "sira": 5
+        "sira": 6
     },
     "7": {
         "baslik": "SAKSILI ÇİÇEK LEGO",
@@ -23,7 +23,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5aGHmVqLQOUpx2avVBH1_Zr7ilPiejecyEsdJXn3pCCVBDR5bC3djATrN&s=10",
         "aciklama": "12 Lİ STAND HALİNDE GÖNDERİLİR.",
-        "sira": 6
+        "sira": 7
     },
     "8": {
         "baslik": "BUN ÇİN MNATISI",
@@ -36,7 +36,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyPvfC5iKkBhxo9qRejddJyMvnEpKyEjcEvDFpKDuQUQ&s",
         "aciklama": "-Stand içeriği 12 adet bulunmaktadır.\n\n-Sevimli ve yumuşak tasarımıyla çocukların ve yetişkinlerin dikkatini çeker.\n\n- Çin mantısı şeklinde tasarlanmış, eğlenceli ve şirin bir oyuncak.\n\n- Yüksek kaliteli malzemeden üretilmiş, dayanıklı ve uzun ömürlüdür.\n\n- atma ve rahatlama amacıyla kullanılabilir, elinizi sıkıp bırakarak keyifli vakit geçirebilirsiniz.\n\n",
-        "sira": 7
+        "sira": 8
     },
     "9": {
         "baslik": "NEE DOH BUZ BALL",
@@ -49,7 +49,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDGaBvDy2JGGmQl0gWdT9b9iHhgL-Xw5wdRJSfGhk3vA&s=10",
         "aciklama": " Kutu içeriği 12 adettir.\n Özel Fuzz (Tüylü) Doku: Kadifemsi, yumuşak ve farklı dokunuş hissi sunar\n Stres Giderici Etki: Sıkıldıkça rahatlatır, gerginliği azaltmaya yardımcı olur\n Esnek & Sıkılabilir: Bastırıldığında şekil alır, bırakıldığında eski haline döner\n Duyusal Oyuncak: Dokunma duyusunu destekler, odaklanmayı artırmaya yardımcı olur\n Dayanıklı Malzeme: Uzun süreli kullanıma uygun, yırtılmaya karşı dirençlidir\n Hafif & Taşınabilir: Çanta, masa veya cepte rahatlıkla taşınabilir\n Eğlenceli Tasarım: Gülen yüz detayıyla çocuklar ve yetişkinler için eğlenceli kullanım\n Çok Amaçlı Kullanım: Evde, ofiste, okulda ve seyahatte idealdir\n Yaş Grubu: 3 yaş ve üzeri kullanım için uygundur",
-        "sira": 8
+        "sira": 9
     },
     "10": {
         "baslik": "SPİNBALL YAYLI STRES TOPU",
@@ -62,7 +62,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://cdn03.ciceksepeti.com/cicek/kcm1146686-1/S/spinning-ball-bas-dondur-stres-topu-oyuncagi-ithal-rulmanli-yayli-hizli-topac-uzun-donus-donen-top-spin-ball-spinner-kcm1146686-dd5aeadf-4df2-4be0-9f7b-73f916427e2c.jpg",
         "aciklama": "Spinning Ball Bas Döndür Stres Topu Oyuncağı İthal Rulmanlı Yaylı Hızlı Topaç Uzun Dönüş Dönen Top Spin Ball Spinner",
-        "sira": 9
+        "sira": 10
     },
     "11": {
         "baslik": "ANAHTARLIK ŞEKLİNDE STRES ÇARKI",
@@ -75,7 +75,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ8LaUYSZeXrDr-DURa7OzcHp0TvgtnZTKirKCgH45rg&s=10",
         "aciklama": "HEM STRES ÇARKI HEM ANAHTARLIK EN AZ ALIM 50 ADETTİR.",
-        "sira": 10
+        "sira": 11
     },
     "12": {
         "baslik": "FLORİST BLOK ÇİÇEK",
@@ -88,7 +88,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFXS5Kg9xaoiYzDiwKx0sNUVZMxVzChZORJcooU9ABsw&s",
         "aciklama": "Doğanın zarif çiçek tasarımlarını yaratıcı yapı blokları eğlencesiyle buluşturan Pasifik 9093 Çiçek Lego, hem keyifli bir inşa deneyimi hem de tamamlandığında çalışma masası, kitaplık ve çocuk odası raflarına renk katan şık bir dekoratif obje sunuyor!\n\nBotanik serisi konseptiyle tasarlanan bu renkli çiçek yapı blokları; farklı yaprak, taç yaprak ve sap parçalarının adım adım birleştirilmesiyle estetik çiçek figürleri oluşturmanıza olanak tanır. Hem çocukların el becerisini ve odaklanma süresini geliştiren eğitici bir yapım oyuncağı hem de gençler ve yetişkinler için stres azaltıcı, masaüstü dekoru olarak sergilenebilen modern bir hobi setidir. Solmayan yapısıyla uzun süre dekoratif görünümünü koruyan bu seri; doğum günü, karne, Anneler Günü ve özel günlerde sevdiklerinize hediye edebileceğiniz yaratıcı bir seçenektir. (Not: Seri 12'li stant kutusu içerisinde farklı çiçek çeşitlerinden oluşmaktadır; tekli alımlarda stok durumuna göre 1 adet kutu gönderilir veya 12'li tam stant olarak tercih edilebilir.",
-        "sira": 11
+        "sira": 12
     },
     "13": {
         "baslik": "VANTUZ TELEFON TUTUCU",
@@ -101,7 +101,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqmnuhuz6pyeFUWmbPy7yPKiOMv-UXD8twbdiZAA7B1KzmHv2pyyV4HfT2&s=10",
         "aciklama": " vantuz, aynalara, pencerelere ve herhangi düz bir yüzeye güçlü bir şekilde yapışarak telefonunuzu sabitler, eller serbest video ve özçekimler çekmenizi sağlar. Eşsiz dayanıklılık: Maceraperest, hareketli yaşam tarzınıza dayanacak şekilde tasarlanmıştır\n\nböylece düşme endişesi taşımadan harika fotoğraflar çekebilirsiniz. Soyun, yapıştırın, yapıştırın ve keyfini çıkarın: Kaymayan silikon pedi ve yapışkan arka yüzeyi sayesinde hızlı ve sorunsuz bir şekilde takılabilir, uygulama süreci kolaydır. Yaratıcı potansiyelinizi genişletin: Sosyal medya tutkunları ve etkileyiciler için tasarlanmış bu montaj, TikTok, Instagram ve diğer platformlarda epik, profesyonel kalitede video ve fotoğraflar çekmenize yardımcı olur. Çok yönlü ve pratik: Üç farklı boyutta mevcuttur ve içerik üretimine yeni bir boyut kazandırmak isteyen herkesin vazgeçilmez yardımcısıdır.",
-        "sira": 12
+        "sira": 13
     },
     "14": {
         "baslik": "KATLANAİLİR ŞEMSİYE",
@@ -114,7 +114,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRumTWJiQvTZQBDJUTQJujmwxF1GdWFPxQ-vrmnkunzbg&s=10",
         "aciklama": "Katlanabilir yapısı sayesinde çanta, araç torpidosu veya ofis çekmecesinde kolayca taşınabilir. Yağmurlu havalarda etkili koruma sağlayan sağlam iskelet sistemi, günlük kullanım için uzun ömürlü bir çözüm sunar. Hafif ve taşınabilir yapısıyla kullanıcıların her an yanında taşıyabileceği pratik bir aksesuardır.\n\nGeniş baskı alanına sahip panelleri sayesinde firma logosu, marka adı ve kurumsal mesajların uygulanmasına uygundur. Fuarlar, seminerler, açık hava etkinlikleri, kurumsal organizasyonlar ve müşteri kampanyalarında tercih edilen Rubber Saplı Katlanır Şemsiye, markanızın geniş kitlelere ulaşmasına yardımcı olur. Günlük yaşamda sık kullanılan bir ürün olması sayesinde reklam mesajınızın uzun süre görünür kalmasını sağlar.\n\nKaymaz ve ergonomik kauçuk sapı, yağışlı havalarda güvenli tutuş sağlayarak kullanım konforunu artırır. Şık görünümü ve fonksiyonel yapısıyla hem çalışanlar hem de müşteriler için değerli bir kurumsal hediye seçeneği olan 6309 Rubber Saplı Katlanır Şemsiye, marka bilinirliğini artıran etkili promosyon ürünleri arasında yer alır.",
-        "sira": 4
+        "sira": 5
     },
     "15": {
         "baslik": "ELMAS TAŞ DÖŞEME SETİ",
@@ -124,10 +124,10 @@ const urunlerVeritabani = {
         "barkodKodu": "6917479360024",
         "eskiFiyat": "165",
         "fiyat": "150",
-        "indirim": "",
+        "indirim": "%10",
         "resim": "https://m.media-amazon.com/images/I/81VEQj+HhrL.jpg",
         "aciklama": "Koleksiyonun en sevimli kahramanını renkli taşlarla tamamla; yaşam alanına tatlı bir dokunuş kat. Kalın Ahşap Tuval Üzerinde Sergile Rulo yüzeyli setlerden farklı olarak bu ürünler, kalın ahşap destekli tuval üzerinde doğrudan tablo formundadır. Formunu korur; tamamlandığında çerçeveleme gerektirmeden dekoratif tablo olarak sergilenebilir. Karakter Severlere Kişisel Bir Sürpriz Doğum günü veya içinden gelen özel bir hediye… Bu koleksiyon, sevilen karakterleri keyifli bir hobi deneyimiyle buluşturur. İster hediye et ister el emeğinle hazırlayıp ver. Nasıl Yapılır? Taşların renk kodlarını tuval üzerindeki sembollerle eşleştir. Taş yerleştirme kaleminin ucunu mumla hazırla. Taşları tepsiye döküp kalemle yapışkanlı alanlara yerleştir. Ürün Özellikleri - Uygulama Tekniği: Renkli taşlarla elmas boyama / diamond painting Paket İçeriği - Ahşap destekli tuval, renkli taşlar, taş kalemi, tepsisi ve uygulama mumu. Ürünler hobi seti olarak gönderilir; tamamlanmış tablo değildir.",
-        "sira": 3
+        "sira": 4
     },
     "16": {
         "baslik": "BRIXO BLOK",
@@ -140,7 +140,7 @@ const urunlerVeritabani = {
         "indirim": "",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKl_w7IyIYqQUhDX73PvCSFczUVGb3oiY1jtvG_GyTbw&s=10",
         "aciklama": "BRİXO 18 FARKLI MODEL BULUNMAKTADIR.",
-        "sira": 2
+        "sira": 3
     },
     "17": {
         "baslik": "SARILABİLEN PELUŞ MAYMUN OYUNCAK",
@@ -153,6 +153,19 @@ const urunlerVeritabani = {
         "indirim": "%10",
         "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTzcquwU84wYij8uNaQf26Lh7bQIeq6K5ctpN0OFwn-w&s=10",
         "aciklama": "Sevimli maymunlar, sıcacık dokusuyla ve renkli tasarımıyla göz dolduruyor. Elleri cırt cırtlı olduğu için istediğiniz şekilde kullanabilir, sallayabilir veya boynunuza sarabilirsiniz.\n\n ",
+        "sira": 2
+    },
+    "18": {
+        "baslik": "ÇİLEK TAVŞAN PELUŞ",
+        "kategori": "PELUŞLAR",
+        "marka": "Birlik Oyuncak",
+        "stokKodu": "JET-999",
+        "barkodKodu": "6921236549854",
+        "eskiFiyat": "170",
+        "fiyat": "140",
+        "indirim": "",
+        "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpCLc9VqUKvbI59_uZMcy0jT64v5l2fmELf3lUU-n2qVER-AwlVtinvyU&s=10",
+        "aciklama": "Fermuarlı yapısı sayesinde, peluş oyuncak kolayca açılıp kapanabilir ve saklama sırasında da pratik bir kullanım sunar\nürün peluş tavşan 20 cm boyundadır.",
         "sira": 1
     }
 };
