@@ -203,11 +203,11 @@ const bosKategorilerDB = {
     "MODEL ARABALAR": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaiIO07ZE5Og2QEQ1SThjLmoR5-wLATybS2tX8CQBD8w&s=10",
     "UZAKTAN KUMANDALI ARAÇLAR": "https://cdn.akakce.com/z/rastar/rastar-112-mclaren-f1-mcl36-uzaktan-kumandali-araba.jpg",
     "KOLEKSİYON BEBEKLERİ": "https://hupalupa.store/antonio-juan-baby-love-orgu-takimli-bebek-82401-et-bebekler-antonio-juan-66244-37-K.jpg",
-    "OYUNLAR": "https://storage.oyungezer.com.tr/ogz-public/public/content/2023/03/18/content_6415a110d75c6_77855.jpg",
     "STRES OYUNCAKLARI": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvIoo-Wj1yPBdQ6i1yE05xcfSCoL_0zRqyMKL6TcAEdw&s=10",
     "AKSESUAR ÜRÜNLER": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzEVYg8Ky_e_v1LNTsX7s_NXkHuGipP70_UE-s3-QEdw&s=10",
     "HOBİ ÜRÜNLERİ": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-SSZ2bGoSnCE4x1xAuxpwc1CU2zQUe8zD9Y433A121A&s=10",
-    "YAPI OYUNCAKLARI": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6T_QKigJ0qVU3WHXT9deepWfz2Sx-WnvEP14z3rY_A&s=10"
+    "YAPI OYUNCAKLARI": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6T_QKigJ0qVU3WHXT9deepWfz2Sx-WnvEP14z3rY_A&s=10",
+    "OYUNLAR": "https://storage.oyungezer.com.tr/ogz-public/public/content/2023/03/18/content_6415a110d75c6_77855.jpg"
 };
 
 const kategoriSirasiDB = [
