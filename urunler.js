@@ -320,7 +320,7 @@ const urunlerVeritabani = {
         "eskiFiyat": "",
         "fiyat": "130",
         "indirim": "",
-        "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFbJM2OmEM1les5bcZN6u0P24Ih2MQIOD-ryp8eh6o5Q&s=10",
+        "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5SEUqgWgb1YDscCCRtR1hUaAixgLLL0GRgj8dw5cCbQ&s",
         "aciklama": "Bounzy Pals, yumuşak peluş kaplamalı ve iç yapısındaki zıplama mekanizması sayesinde yere atıldığında seken hayvan figürlü oyuncak toplardır.",
         "sira": 1
     }
